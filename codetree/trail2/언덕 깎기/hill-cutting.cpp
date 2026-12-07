@@ -13,8 +13,6 @@ int main() {
     }
 
     int ans = INT_MAX;
-    int M = *max_element(A.begin(), A.end());
-    int m = *min_element(A.begin(), A.end());
 
     for(int i = 0; i <= 83; i++){
         int low = i;
